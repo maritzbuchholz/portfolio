@@ -8,7 +8,7 @@ const PROJECTS = [
         description: "Band website with merchant capabilities",
         stack: ["Stripe Checkout", "TypeScript", "Node.js", "Express.js", "React", "MySQL", "Railway", "Claude Code"],
         repo: "https://github.com/maritzbuchholz/stare-server",
-        live: "https://starenyhc.netlify.app/"
+        live: "https://stareny.netlify.app/"
     },
     {
         ref: "002",
